@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Music Player</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
+        integrity="sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+
+<body>
+    <div class="outer">
+        <div style="margin-top: 20px; padding: 0px 20px;">
+        <nav>
+            <div class="circle">
+                <i class="fa-solid fa-angle-left"></i>
+            </div>
+            <div class="circle">
+                <i class="fa-solid fa-bars"></i>
+            </div>
+        </nav>
+        </div>
+        <div id="box">
+
+        </div>
+        <marquee behavior="" direction="" id="mar" style="margin: 10px 0px;"> Song1</marquee>
+        <audio src="music/song1.mp3" id="audio"></audio>
+        <div>
+        <input type="range" id="progress" value="0" >
+        </div>
+        <div id="btn">
+            <i class="fa-solid fa-backward" onclick="pre()"></i>
+            <i class="fa-solid fa-play" id="pl" onclick="aplay()"></i>
+            <i class="fa-solid fa-pause" id="pa" onclick="aPause()"></i>
+            <i class="fa-solid fa-forward" onclick="nxt()"></i>
+
+        </div>
+    </div>
+    <script src="js/script.js"></script>
+</body>
+
+</html

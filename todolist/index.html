@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TO DO LIST</title>
+    <link rel="stylesheet" href="css/bootstrap.css">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+    <div class="container">
+        <div class="row">
+            <div class="col-sm-4 mx-auto mt-5">
+                <div class="card  mycard">
+                    <div class="card-header">
+                        <h3 class="text-center">TO DO LIST</h3>
+                    </div>
+                    <div class="card-body">
+                        <form id="todo-form">
+                            <div class="d-flex">
+                                <input type="text" id="text" class="form-control" placeholder="Add a new task"
+                                    required>
+                                <button type="submit" class="btn btn-primary btn-outline-dark ms-2" onclick="add()">➕</button>
+                            </div>
+                        </form>
+                        <div id="item" class="text-dark mt-4">
+                            
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+
+
+    <script src="js/bootstrap.bundle.js"></script>
+    <script src="js/main.js"></script>
+</body>
+
+</html>
